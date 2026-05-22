@@ -1,0 +1,8 @@
+.DS_Store
+.dvc/tmp/
+.venv/
+__pycache__/
+*.pyc
+data/clean/
+data/transformed/
+data/features/
